@@ -1,0 +1,43 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Test results and coverage reports
+TestResults/
+CoverageReport/
+*.trx
+coverage.cobertura.xml
+
+# ASP.NET Core
+appsettings.Local.json
+appsettings.*.local.json
+
+# Docker
+docker-compose.override.yml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# EF Core
+*.dbmdl
+
+# Logs
+*.log
